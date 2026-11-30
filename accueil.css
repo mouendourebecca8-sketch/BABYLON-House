@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    width: 100%;
+}
+.maison{
+    background: wheat;
+    padding: 20px;
+    line-height: 1.5;
+    justify-content: space-between;
+    align-items: center;          
+    
+}
+.aide{
+    background: #F8F4E8;
+    padding: 20px;
+    line-height: 1.5;
+    
+}
+.badge{
+    text-transform: uppercase;
+    font-family: monospace;
+    border: 2px dashed #d4af37;
+    color: #d4af37;
+}
+h1{
+    font-family: sans-serif;
+    margin: 0;
+    text-shadow: 
+    0 0 5px #d4af37,   
+    0 0 15px #d4af37,  
+    0 0 30px #d4af37,  
+    2px 2px 4px rgba(0, 0, 0, 0.8);    
+    animation: pulsation-brillance 2s ease-in-out infinite alternate;
+    color: #F8F4E8;
+    
+}
+
+h3{
+    color: #d4af37;
+    font-family: 'poppins', sans-serif;
+}
+header{
+    background: rgb(6, 84, 6);
+    padding: 20px 40px;
+    line-height: 1.5;
+    box-shadow: 0 2px 10px ;
+}
+header a{
+    margin-left: 30px;
+    font-weight: 500;
+    color: wheat; 
+    float: right;
+}
+footer{
+    background: rgb(6, 84, 6);
+    padding: 20px;
+    line-height: 1.5;
+
+}
+h4{
+    color: #F8F4E8;
+}
+footer a{
+    color: wheat;
+}
